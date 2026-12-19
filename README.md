@@ -2,7 +2,7 @@
 
 # Hi, I'm Morante 👋
 
-I work on **AI and data**, designing solutions and keeping an eye on what's next in AI.
+I work on **AI and data**, designing solutions and keeping an eye on what's next in physical AI.
 
 I hold a **PhD in robotics** (UC3M) on how robots can learn actions
 from human demonstrations, focusing on the *goal* of the action rather than copying the movement.
