@@ -20,7 +20,7 @@ These days I'm back to building robots for fun.
 
 ## The path
 
-I'm learning (and remembering) robotics by building robots as a series of capstones. Each one is independent, harder
+I'm learning how to apply AI assisted design on robotics by building robots as a series of capstones. Each one is independent, harder
 than the one before, and built end to end: electronics, mechanics, code, photos and videos, in its own repository.
 From the Spider-Bot on, each robot has a **build log** (the story step by step, dead ends included, so it can be
 repeated) and an **AI log** (what was designed with AI help and how it was checked).
