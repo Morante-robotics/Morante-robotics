@@ -1,4 +1,5 @@
-"""Draws assets/roadmap.png, the capstone path shown on the profile README.
+"""Draws assets/roadmap.png, the capstone path shown on the profile README, and the card of the capstone being built
+until it has a photo (assets/cards/air-ring.jpg).
 
 Edit STAGES (status: done | now | next) and run:  python3 assets/src/roadmap.py
 Needs Pillow and the macOS system font Avenir Next.
@@ -10,11 +11,12 @@ from PIL import Image, ImageDraw, ImageFont
 STAGES = [
     ("Arduino Starter Kit", "arduino", "done", ["Electronics, PWM, ADC,", "interrupts, sensors"]),
     ("Spider-Bot replica", "spider", "done", ["CAD and 3D printing,", "linkages, motors, batteries"]),
+    ("Air Ring", "ring", "now", ["Body sensors, machine", "learning, teleoperation"]),
     ("Quadruped", "quadruped", "next", ["ROS 2, MuJoCo, RL,", "sim-to-real, VLM planning"]),
     ("Humanoid", "humanoid", "next", ["RL in simulation,", "robot foundation models"]),
 ]
 
-W, H, S = 1280, 540, 4  # logical size, supersampling (saved at 2x for retina)
+W, H, S = 1400, 540, 4  # logical size, supersampling (saved at 2x for retina)
 BG, GRID = (24, 25, 28), (36, 38, 42)
 WHITE, GREY, DIM = (236, 238, 240), (150, 156, 164), (92, 98, 106)
 STATUS = {
@@ -89,6 +91,18 @@ def spider(cx, cy, c):
         d.ellipse(P(cx + ex - 2, cy - 5, cx + ex + 2, cy - 1), fill=c)
 
 
+def ring(cx, cy, c):  # an open hand and its forearm, with the ring round it
+    for side in (-1, 1):
+        line([(cx + side * 15, cy + 2), (cx + side * 21, cy + 58)], c, 4)  # forearm
+    for dx, top in ((-15, -46), (-5, -56), (5, -53), (15, -42)):  # fingers
+        line([(cx + dx, cy - 22), (cx + dx * 1.25, cy + top)], c, 6)
+    line([(cx + 17, cy - 6), (cx + 34, cy - 26)], c, 6)  # thumb
+    rect(cx - 20, cy - 26, cx + 20, cy + 4, c, r=8, fill=BG)  # palm
+    rect(cx - 32, cy + 22, cx + 32, cy + 42, c, r=8, fill=BG)  # the ring and its sensors
+    for dx in (-18, 0, 18):
+        joint(cx + dx, cy + 32, c, 4)
+
+
 def quadruped(cx, cy, c):
     far = tuple(int(BG[j] * 0.45 + c[j] * 0.55) for j in range(3))
     for col, dx in ((far, 9), (c, 0)):  # far legs a step behind, near legs in front
@@ -116,7 +130,7 @@ def humanoid(cx, cy, c):
             joint(*j, c)
 
 
-ICONS = {"arduino": arduino, "spider": spider, "quadruped": quadruped, "humanoid": humanoid}
+ICONS = {"arduino": arduino, "spider": spider, "ring": ring, "quadruped": quadruped, "humanoid": humanoid}
 
 # Blueprint grid
 for x in range(0, W, 40):
@@ -173,3 +187,16 @@ for i in range(len(STAGES) - 1):
 
 img.resize((W * 2, H * 2), Image.LANCZOS).save(OUT, optimize=True)
 print(OUT)
+
+# The card: the icon alone, in its «building now» circle, on the same grid
+img = Image.new("RGB", (270 * S, 169 * S), BG)
+d = ImageDraw.Draw(img)
+for x in range(15, 270, 20):
+    d.line(P(x, 0, x, 169), fill=GRID, width=S // 2)
+for y in range(4, 169, 20):
+    d.line(P(0, y, 270, y), fill=GRID, width=S // 2)
+d.ellipse(P(135 - 74, 84 - 74, 135 + 74, 84 + 74), fill=BG, outline=STATUS["now"][0], width=4 * S)
+ring(135, 86, WHITE)
+CARD = OUT.parent / "cards" / "air-ring.jpg"
+img.resize((800, 500), Image.LANCZOS).save(CARD, quality=90)
+print(CARD)

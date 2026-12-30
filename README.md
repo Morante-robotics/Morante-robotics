@@ -25,14 +25,15 @@ than the one before, and built end to end: electronics, mechanics, code, photos 
 From the Spider-Bot on, each robot has a **build log** (the story step by step, dead ends included, so it can be
 repeated) and an **AI log** (what was designed with AI help and how it was checked).
 
-<img src="assets/roadmap.png" width="100%" alt="The capstone path: 0 Arduino Starter Kit (done), 1 Spider-Bot replica (done), 2 Quadruped (next), 3 Humanoid (next)">
+<img src="assets/roadmap.png" width="100%" alt="The capstone path: 0 Arduino Starter Kit (done), 1 Spider-Bot replica (done), 2 Air Ring (building now), 3 Quadruped (next), 4 Humanoid (next)">
 
 | # | Capstone | Robot | What I learn | Status |
 |---|---|---|---|---|
 | 0 | [Arduino Starter Kit R4](https://github.com/Morante-robotics/arduino-starter-kit) | Projects from the Arduino Projects Book; Arduino Certification: Fundamentals passed | Basic electronics, microcontroller programming: PWM, ADC, interrupts, sensors | Done |
 | 1 | [Spider-Bot replica](https://github.com/Morante-robotics/spider-bot-replica) | Replica of the Avengers Campus Spider-Bot: 8 legs driven by one motor, LED eyes, walks when switched on | Soldering, CAD and 3D printing, linkages and gears, motor and battery sizing | Done |
-| 2 | Quadruped | SpotMicro remixed for 12 bus servos, walking with a learned policy and following natural-language orders | ROS 2, simulation (MuJoCo), reinforcement learning, sim-to-real, VLM planning | Planned |
-| 3 | Humanoid | Humanoid based on an open-source design, modified | Reinforcement learning in simulation, robot foundation models | Planned |
+| 2 | [Air Ring](https://github.com/Morante-robotics/air-ring) | A ring of sensors on the forearm that reads what the hand does and, if it works, drives a robotic hand at a distance | Sensors on the body, real-time signals, machine learning on my own data, teleoperation | Building now |
+| 3 | Quadruped | SpotMicro remixed for 12 bus servos, walking with a learned policy and following natural-language orders | ROS 2, simulation (MuJoCo), reinforcement learning, sim-to-real, VLM planning | Planned |
+| 4 | Humanoid | Humanoid based on an open-source design, modified | Reinforcement learning in simulation, robot foundation models | Planned |
 
 Videos of the builds: [youtube.com/@morante-robotics](https://www.youtube.com/@morante-robotics).
 
@@ -40,6 +41,11 @@ Videos of the builds: [youtube.com/@morante-robotics](https://www.youtube.com/@m
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Morante-robotics/air-ring"><img src="assets/cards/air-ring.jpg" width="100%" alt="air-ring: drawing of an open hand with a ring of sensors on the forearm"></a>
+<br><a href="https://github.com/Morante-robotics/air-ring"><b>air-ring</b></a> <img src="https://img.shields.io/badge/capstone%202%20·%20building%20now-fb8500" alt="capstone 2 · building now">
+<br>A ring of sensors on the forearm that reads what the hand does, to drive a robotic hand at a distance. First step: a study of which sensors could do it.
+</td>
 <td width="50%" valign="top">
 <a href="https://github.com/Morante-robotics/robotics-harness"><img src="assets/cards/robotics-harness.jpg" width="100%" alt="robotics-harness"></a>
 <br><a href="https://github.com/Morante-robotics/robotics-harness"><b>robotics-harness</b></a> <img src="https://img.shields.io/badge/new-blue" alt="new">
