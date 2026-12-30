@@ -1,5 +1,4 @@
-"""Draws assets/roadmap.png, the capstone path shown on the profile README, and the card of the capstone being built
-until it has a photo (assets/cards/air-ring.jpg).
+"""Draws assets/roadmap.png, the capstone path shown on the profile README.
 
 Edit STAGES (status: done | now | next) and run:  python3 assets/src/roadmap.py
 Needs Pillow and the macOS system font Avenir Next.
@@ -187,16 +186,3 @@ for i in range(len(STAGES) - 1):
 
 img.resize((W * 2, H * 2), Image.LANCZOS).save(OUT, optimize=True)
 print(OUT)
-
-# The card: the icon alone, in its «building now» circle, on the same grid
-img = Image.new("RGB", (270 * S, 169 * S), BG)
-d = ImageDraw.Draw(img)
-for x in range(15, 270, 20):
-    d.line(P(x, 0, x, 169), fill=GRID, width=S // 2)
-for y in range(4, 169, 20):
-    d.line(P(0, y, 270, y), fill=GRID, width=S // 2)
-d.ellipse(P(135 - 74, 84 - 74, 135 + 74, 84 + 74), fill=BG, outline=STATUS["now"][0], width=4 * S)
-ring(135, 86, WHITE)
-CARD = OUT.parent / "cards" / "air-ring.jpg"
-img.resize((800, 500), Image.LANCZOS).save(CARD, quality=90)
-print(CARD)

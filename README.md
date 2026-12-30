@@ -42,7 +42,7 @@ Videos of the builds: [youtube.com/@morante-robotics](https://www.youtube.com/@m
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Morante-robotics/air-ring"><img src="assets/cards/air-ring.jpg" width="100%" alt="air-ring: drawing of an open hand with a ring of sensors on the forearm"></a>
+<a href="https://github.com/Morante-robotics/air-ring"><img src="assets/cards/air-ring.jpg" width="100%" alt="air-ring: concept picture of a hand with a ring of sensors on the forearm, beside a robotic hand making the same gesture"></a>
 <br><a href="https://github.com/Morante-robotics/air-ring"><b>air-ring</b></a> <img src="https://img.shields.io/badge/capstone%202%20·%20building%20now-fb8500" alt="capstone 2 · building now">
 <br>A ring of sensors on the forearm that reads what the hand does, to drive a robotic hand at a distance. First step: a study of which sensors could do it.
 </td>
