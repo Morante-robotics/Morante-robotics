@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 STAGES = [
     ("Arduino Starter Kit", "arduino", "done", ["Electronics, PWM, ADC,", "interrupts, sensors"]),
-    ("Spider-Bot replica", "spider", "now", ["CAD and 3D printing,", "linkages, motors, batteries"]),
+    ("Spider-Bot replica", "spider", "done", ["CAD and 3D printing,", "linkages, motors, batteries"]),
     ("Quadruped", "quadruped", "next", ["ROS 2, MuJoCo, RL,", "sim-to-real, VLM planning"]),
     ("Humanoid", "humanoid", "next", ["RL in simulation,", "robot foundation models"]),
 ]

@@ -25,12 +25,12 @@ than the one before, and built end to end: electronics, mechanics, code, photos 
 From the Spider-Bot on, each robot has a **build log** (the story step by step, dead ends included, so it can be
 repeated) and an **AI log** (what was designed with AI help and how it was checked).
 
-<img src="assets/roadmap.png" width="100%" alt="The capstone path: 0 Arduino Starter Kit (done), 1 Spider-Bot replica (building now), 2 Quadruped (next), 3 Humanoid (next)">
+<img src="assets/roadmap.png" width="100%" alt="The capstone path: 0 Arduino Starter Kit (done), 1 Spider-Bot replica (done), 2 Quadruped (next), 3 Humanoid (next)">
 
 | # | Capstone | Robot | What I learn | Status |
 |---|---|---|---|---|
 | 0 | [Arduino Starter Kit R4](https://github.com/Morante-robotics/arduino-starter-kit) | Projects from the Arduino Projects Book; Arduino Certification: Fundamentals passed | Basic electronics, microcontroller programming: PWM, ADC, interrupts, sensors | Done |
-| 1 | [Spider-Bot replica](https://github.com/Morante-robotics/spider-bot-replica) | Replica of the Avengers Campus Spider-Bot: 8 legs driven by one motor, LED eyes, walks when switched on | Soldering, CAD and 3D printing, linkages and gears, motor and battery sizing | In progress |
+| 1 | [Spider-Bot replica](https://github.com/Morante-robotics/spider-bot-replica) | Replica of the Avengers Campus Spider-Bot: 8 legs driven by one motor, LED eyes, walks when switched on | Soldering, CAD and 3D printing, linkages and gears, motor and battery sizing | Done |
 | 2 | Quadruped | SpotMicro remixed for 12 bus servos, walking with a learned policy and following natural-language orders | ROS 2, simulation (MuJoCo), reinforcement learning, sim-to-real, VLM planning | Planned |
 | 3 | Humanoid | Humanoid based on an open-source design, modified | Reinforcement learning in simulation, robot foundation models | Planned |
 
@@ -40,11 +40,6 @@ Videos of the builds: [youtube.com/@morante-robotics](https://www.youtube.com/@m
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Morante-robotics/spider-bot-replica"><img src="assets/cards/spider-bot.jpg" width="100%" alt="spider-bot-replica"></a>
-<br><a href="https://github.com/Morante-robotics/spider-bot-replica"><b>spider-bot-replica</b></a> <img src="https://img.shields.io/badge/capstone%201%20·%20in%20progress-orange" alt="capstone 1 · in progress">
-<br>Spider-Bot replica: 8 legs driven by one motor, 3D-printed. Build log, CAD in code, design checks, simulation.
-</td>
 <td width="50%" valign="top">
 <a href="https://github.com/Morante-robotics/robotics-harness"><img src="assets/cards/robotics-harness.jpg" width="100%" alt="robotics-harness"></a>
 <br><a href="https://github.com/Morante-robotics/robotics-harness"><b>robotics-harness</b></a> <img src="https://img.shields.io/badge/new-blue" alt="new">
@@ -58,10 +53,17 @@ Videos of the builds: [youtube.com/@morante-robotics](https://www.youtube.com/@m
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/Morante-robotics/spider-bot-replica"><img src="assets/cards/spider-bot.jpg" width="100%" alt="spider-bot-replica: the finished robot, red, with its two eyes lit"></a>
+<br><a href="https://github.com/Morante-robotics/spider-bot-replica"><b>spider-bot-replica</b></a> <img src="https://img.shields.io/badge/capstone%201%20·%20done-brightgreen" alt="capstone 1 · done">
+<br>Fan-made Spider-Bot replica that walks: 8 legs driven by one motor, 3D-printed. Print files, assembly manual, build log, CAD in code, simulation.
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/Morante-robotics/arduino-starter-kit"><img src="assets/cards/arduino-starter-kit.jpg" width="100%" alt="arduino-starter-kit"></a>
 <br><a href="https://github.com/Morante-robotics/arduino-starter-kit"><b>arduino-starter-kit</b></a> <img src="https://img.shields.io/badge/capstone%200%20·%20done-brightgreen" alt="capstone 0 · done">
 <br>The Arduino Projects Book projects with my own code, circuits and videos.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Morante-robotics/desktop-hud"><img src="assets/cards/desktop-hud.jpg" width="100%" alt="desktop-hud"></a>
 <br><a href="https://github.com/Morante-robotics/desktop-hud"><b>desktop-hud</b></a> <img src="https://img.shields.io/badge/workbench%20·%20done%20for%20now-brightgreen" alt="workbench · done for now">
