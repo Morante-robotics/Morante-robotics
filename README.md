@@ -29,7 +29,7 @@ repeated) and an **AI log** (what was designed with AI help and how it was check
 
 | # | Capstone | Robot | What I learn | Status |
 |---|---|---|---|---|
-| 0 | [Arduino Starter Kit R4](https://github.com/Morante-robotics/arduino-starter-kit) | Projects from the Arduino Projects Book; Arduino Certification: Fundamentals passed | Basic electronics, microcontroller programming: PWM, ADC, interrupts, sensors | Done |
+| 0 | [Arduino Starter Kit R4](https://github.com/Morante-robotics/arduino-starter-kit) | Projects from the Arduino Projects Book; Arduino Certification: Electronics and Physical Computing passed | Basic electronics, microcontroller programming: PWM, ADC, interrupts, sensors | Done |
 | 1 | [Spider-Bot replica](https://github.com/Morante-robotics/spider-bot-replica) | Replica of the Avengers Campus Spider-Bot: 8 legs driven by one motor, LED eyes, walks when switched on | Soldering, CAD and 3D printing, linkages and gears, motor and battery sizing | Done |
 | 2 | [Air Ring](https://github.com/Morante-robotics/air-ring) | A ring of sensors on the forearm that reads what the hand does and, if it works, drives a robotic hand at a distance | Sensors on the body, real-time signals, machine learning on my own data, teleoperation | Building now |
 | 3 | Quadruped | SpotMicro remixed for 12 bus servos, walking with a learned policy and following natural-language orders | ROS 2, simulation (MuJoCo), reinforcement learning, sim-to-real, VLM planning | Planned |
