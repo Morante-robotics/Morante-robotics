@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 STAGES = [
     ("Arduino Starter Kit", "arduino", "done", ["Electronics, PWM, ADC,", "interrupts, sensors"]),
     ("Spider-Bot replica", "spider", "done", ["CAD and 3D printing,", "linkages, motors, batteries"]),
-    ("Air Ring", "ring", "now", ["Body sensors, machine", "learning, teleoperation"]),
+    ("Air Reach Bracer", "ring", "now", ["Body sensors, machine", "learning, teleoperation"]),
     ("Quadruped", "quadruped", "next", ["ROS 2, MuJoCo, RL,", "sim-to-real, VLM planning"]),
     ("Humanoid", "humanoid", "next", ["RL in simulation,", "robot foundation models"]),
 ]
@@ -90,14 +90,14 @@ def spider(cx, cy, c):
         d.ellipse(P(cx + ex - 2, cy - 5, cx + ex + 2, cy - 1), fill=c)
 
 
-def ring(cx, cy, c):  # an open hand and its forearm, with the ring round it
+def ring(cx, cy, c):  # an open hand and its forearm, with the bracer round it
     for side in (-1, 1):
         line([(cx + side * 15, cy + 2), (cx + side * 21, cy + 58)], c, 4)  # forearm
     for dx, top in ((-15, -46), (-5, -56), (5, -53), (15, -42)):  # fingers
         line([(cx + dx, cy - 22), (cx + dx * 1.25, cy + top)], c, 6)
     line([(cx + 17, cy - 6), (cx + 34, cy - 26)], c, 6)  # thumb
     rect(cx - 20, cy - 26, cx + 20, cy + 4, c, r=8, fill=BG)  # palm
-    rect(cx - 32, cy + 22, cx + 32, cy + 42, c, r=8, fill=BG)  # the ring and its sensors
+    rect(cx - 32, cy + 22, cx + 32, cy + 42, c, r=8, fill=BG)  # the bracer and its sensors
     for dx in (-18, 0, 18):
         joint(cx + dx, cy + 32, c, 4)
 
